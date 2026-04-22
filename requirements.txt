@@ -1,0 +1,5 @@
+streamlit
+pillow
+numpy
+opencv-python-headless  # headless 版，无 GUI 依赖
+colorblind
